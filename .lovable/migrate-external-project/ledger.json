@@ -1,0 +1,26 @@
+{
+  "source": "https://chemistry-portfolio-quantum.lovable.app/",
+  "capabilities": [
+    {
+      "capability": "Single-page chemistry presentation, navigation and orbital illustration",
+      "source": "Published page",
+      "outcome": "Recreate exact content and styling",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "Interactive qubit slider and measurement",
+      "source": "Published page",
+      "outcome": "Recreate local interaction",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "Database, accounts and external providers",
+      "source": "Published page has no visible data-backed features",
+      "outcome": "No service migration needed for this copy",
+      "status": "not_applicable",
+      "next_action": null
+    }
+  ]
+}
